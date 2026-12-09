@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- google tag for analytics without needing cookies (same as commentarii/index.html) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J80SMH836N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J80SMH836N', {
+    'client_storage': 'none',
+    'anonymize_ip': true
+  });
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The cockpit · AI operating partners for private equity · CʘNSVLTʘR</title>
+<meta name="description" content="CONSVLTOR's AI operating partners help private equity funds, portfolio companies and their advisers design, build and keep running AI-enhanced capabilities, orchestrated through customised cockpits built around key roles.">
+<link rel="canonical" href="https://consvltor.net/cockpit/cockpit_index.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://consvltor.net/cockpit/cockpit_index.html">
+<meta property="og:title" content="The cockpit · CONSVLTOR">
+<meta property="og:description" content="AI operating partners and customised cockpits for the key roles a deal or a company waits on.">
+<meta property="og:image" content="https://consvltor.net/assets/consvltor_cover.jpg">
+<meta property="og:site_name" content="CONSVLTOR">
+<link rel="icon" type="image/png" href="https://consvltor.net/assets/Cfavicon.png">
+<link rel="apple-touch-icon" href="https://consvltor.net/assets/Cfavicon.png">
+<style>
+
+/* ═══════════════════════════════════════════════════════════
+   §1  CONSVLTOR.NET — verbatim variables, reset, base
+═══════════════════════════════════════════════════════════ */
+:root {
+  --brown:         #5c2d00;
+  --brown-mid:     #7a3d00;
+  --brown-light:   #a0601a;
+  --parchment:     #fdf8f0;
+  --parchment-alt: #f5ede0;
+  --ink:           #2a1500;
+  --muted:         #7a5c3a;
+  --rule:          #c9a87a;
+  --font-serif:    'Times New Roman', Times, serif;
+  --font-sans:     Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background: #fff;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+a { color: var(--brown); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ═══════════════════════════════════════════════════════════
+   §2  HEADER / NAV — verbatim from consvltor.net
+═══════════════════════════════════════════════════════════ */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #fff;
+  border-bottom: 1px solid var(--rule);
+}
+
+.nav {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: normal;
+  letter-spacing: 0.1em;
+  color: var(--brown);
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.logo:hover { text-decoration: none; }
+
+.logo-mark,
+.callout .logo-mark,
+em .logo-mark { font-style: normal; font-family: var(--font-serif); }
+
+.nav-links { display: flex; gap: 1.5rem; margin-left: 3rem; }
+
+.nav-links a {
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.nav-links a:hover { color: var(--brown); text-decoration: none; }
+.nav-links a.active { color: #7A3020; }
+
+/* ═══════════════════════════════════════════════════════════
+   §3  SHARED LAYOUT
+═══════════════════════════════════════════════════════════ */
+.container { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
+
+section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 4rem;
+}
+
+.section-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.section-label {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--brown);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.section-sub { font-size: 0.85rem; color: var(--muted); line-height: 1.65; }
+
+.section-body p { margin-bottom: 1rem; max-width: 640px; }
+.section-body p:last-child { margin-bottom: 0; }
+
+/* ═══════════════════════════════════════════════════════════
+   §4  HERO
+═══════════════════════════════════════════════════════════ */
+.hero { padding: 4.5rem 0 3.5rem; position: relative; isolation: isolate; }
+.hero::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); z-index: -1; background: linear-gradient(90deg, rgba(253,248,240,.97) 0%, rgba(253,248,240,.88) 40%, rgba(253,248,240,.25) 100%), url("data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 480%22 preserveAspectRatio=%22xMidYMid slice%22%3E%3Crect width=%221200%22 height=%22480%22 fill=%22%23f1e2c0%22/%3E%3Cfilter id=%22n%22 x=%220%22 y=%220%22 width=%22100%25%22 height=%22100%25%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.011%22 numOctaves=%223%22 seed=%227%22/%3E%3CfeColorMatrix values=%220 0 0 0 0.45  0 0 0 0 0.28  0 0 0 0 0.1  0 0 0 0.9 -0.28%22/%3E%3C/filter%3E%3Crect width=%221200%22 height=%22480%22 filter=%22url(%23n)%22 opacity=%220.55%22/%3E%3Cfilter id=%22g%22 x=%220%22 y=%220%22 width=%22100%25%22 height=%22100%25%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.9%22 numOctaves=%222%22 seed=%223%22/%3E%3CfeColorMatrix values=%220 0 0 0 0.4  0 0 0 0 0.25  0 0 0 0 0.1  0 0 0 0.5 -0.18%22/%3E%3C/filter%3E%3Crect width=%221200%22 height=%22480%22 filter=%22url(%23g)%22 opacity=%220.5%22/%3E%3Cg%20stroke%3D%22%237a4a1c%22%20stroke-width%3D%220.8%22%20opacity%3D%220.26%22%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22880.0%22%20y2%3D%22-86.0%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%221006.3%22%20y2%3D%22-60.9%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%221113.3%22%20y2%3D%2210.7%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%221184.9%22%20y2%3D%22117.7%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%221210.0%22%20y2%3D%22244.0%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%221184.9%22%20y2%3D%22370.3%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%221113.3%22%20y2%3D%22477.3%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%221006.3%22%20y2%3D%22548.9%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22880.0%22%20y2%3D%22574.0%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22753.7%22%20y2%3D%22548.9%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22646.7%22%20y2%3D%22477.3%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22575.1%22%20y2%3D%22370.3%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22550.0%22%20y2%3D%22244.0%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22575.1%22%20y2%3D%22117.7%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22646.7%22%20y2%3D%2210.7%22%2F%3E%3Cline%20x1%3D%22880%22%20y1%3D%22244%22%20x2%3D%22753.7%22%20y2%3D%22-60.9%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%237a4a1c%22%20stroke-width%3D%221.4%22%20opacity%3D%220.5%22%3E%3Ccircle%20cx%3D%22880%22%20cy%3D%22244%22%20r%3D%22196%22%2F%3E%3Ccircle%20cx%3D%22880%22%20cy%3D%22244%22%20r%3D%22186%22%2F%3E%3Ccircle%20cx%3D%22880%22%20cy%3D%22244%22%20r%3D%22112%22%20stroke-dasharray%3D%222%205%22%2F%3E%3Ccircle%20cx%3D%22880%22%20cy%3D%22244%22%20r%3D%2220%22%2F%3E%3Cline%20x1%3D%22880.0%22%20y1%3D%2258.0%22%20x2%3D%22880.0%22%20y2%3D%2248.0%22%2F%3E%3Cline%20x1%3D%22916.3%22%20y1%3D%2261.6%22%20x2%3D%22916.9%22%20y2%3D%2258.6%22%2F%3E%3Cline%20x1%3D%22951.2%22%20y1%3D%2272.2%22%20x2%3D%22953.5%22%20y2%3D%2266.6%22%2F%3E%3Cline%20x1%3D%22983.3%22%20y1%3D%2289.3%22%20x2%3D%22985.0%22%20y2%3D%2286.9%22%2F%3E%3Cline%20x1%3D%221011.5%22%20y1%3D%22112.5%22%20x2%3D%221015.8%22%20y2%3D%22108.2%22%2F%3E%3Cline%20x1%3D%221034.7%22%20y1%3D%22140.7%22%20x2%3D%221037.1%22%20y2%3D%22139.0%22%2F%3E%3Cline%20x1%3D%221051.8%22%20y1%3D%22172.8%22%20x2%3D%221057.4%22%20y2%3D%22170.5%22%2F%3E%3Cline%20x1%3D%221062.4%22%20y1%3D%22207.7%22%20x2%3D%221065.4%22%20y2%3D%22207.1%22%2F%3E%3Cline%20x1%3D%221066.0%22%20y1%3D%22244.0%22%20x2%3D%221076.0%22%20y2%3D%22244.0%22%2F%3E%3Cline%20x1%3D%221062.4%22%20y1%3D%22280.3%22%20x2%3D%221065.4%22%20y2%3D%22280.9%22%2F%3E%3Cline%20x1%3D%221051.8%22%20y1%3D%22315.2%22%20x2%3D%221057.4%22%20y2%3D%22317.5%22%2F%3E%3Cline%20x1%3D%221034.7%22%20y1%3D%22347.3%22%20x2%3D%221037.1%22%20y2%3D%22349.0%22%2F%3E%3Cline%20x1%3D%221011.5%22%20y1%3D%22375.5%22%20x2%3D%221015.8%22%20y2%3D%22379.8%22%2F%3E%3Cline%20x1%3D%22983.3%22%20y1%3D%22398.7%22%20x2%3D%22985.0%22%20y2%3D%22401.1%22%2F%3E%3Cline%20x1%3D%22951.2%22%20y1%3D%22415.8%22%20x2%3D%22953.5%22%20y2%3D%22421.4%22%2F%3E%3Cline%20x1%3D%22916.3%22%20y1%3D%22426.4%22%20x2%3D%22916.9%22%20y2%3D%22429.4%22%2F%3E%3Cline%20x1%3D%22880.0%22%20y1%3D%22430.0%22%20x2%3D%22880.0%22%20y2%3D%22440.0%22%2F%3E%3Cline%20x1%3D%22843.7%22%20y1%3D%22426.4%22%20x2%3D%22843.1%22%20y2%3D%22429.4%22%2F%3E%3Cline%20x1%3D%22808.8%22%20y1%3D%22415.8%22%20x2%3D%22806.5%22%20y2%3D%22421.4%22%2F%3E%3Cline%20x1%3D%22776.7%22%20y1%3D%22398.7%22%20x2%3D%22775.0%22%20y2%3D%22401.1%22%2F%3E%3Cline%20x1%3D%22748.5%22%20y1%3D%22375.5%22%20x2%3D%22744.2%22%20y2%3D%22379.8%22%2F%3E%3Cline%20x1%3D%22725.3%22%20y1%3D%22347.3%22%20x2%3D%22722.9%22%20y2%3D%22349.0%22%2F%3E%3Cline%20x1%3D%22708.2%22%20y1%3D%22315.2%22%20x2%3D%22702.6%22%20y2%3D%22317.5%22%2F%3E%3Cline%20x1%3D%22697.6%22%20y1%3D%22280.3%22%20x2%3D%22694.6%22%20y2%3D%22280.9%22%2F%3E%3Cline%20x1%3D%22694.0%22%20y1%3D%22244.0%22%20x2%3D%22684.0%22%20y2%3D%22244.0%22%2F%3E%3Cline%20x1%3D%22697.6%22%20y1%3D%22207.7%22%20x2%3D%22694.6%22%20y2%3D%22207.1%22%2F%3E%3Cline%20x1%3D%22708.2%22%20y1%3D%22172.8%22%20x2%3D%22702.6%22%20y2%3D%22170.5%22%2F%3E%3Cline%20x1%3D%22725.3%22%20y1%3D%22140.7%22%20x2%3D%22722.9%22%20y2%3D%22139.0%22%2F%3E%3Cline%20x1%3D%22748.5%22%20y1%3D%22112.5%22%20x2%3D%22744.2%22%20y2%3D%22108.2%22%2F%3E%3Cline%20x1%3D%22776.7%22%20y1%3D%2289.3%22%20x2%3D%22775.0%22%20y2%3D%2286.9%22%2F%3E%3Cline%20x1%3D%22808.8%22%20y1%3D%2272.2%22%20x2%3D%22806.5%22%20y2%3D%2266.6%22%2F%3E%3Cline%20x1%3D%22843.7%22%20y1%3D%2261.6%22%20x2%3D%22843.1%22%20y2%3D%2258.6%22%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D%22%237a4a1c%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22%20opacity%3D%220.62%22%3E%3Cpolygon%20points%3D%22970.5%2C153.5%20864.4%2C228.4%20880.0%2C244.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.42%22%2F%3E%3Cpolygon%20points%3D%22970.5%2C153.5%20895.6%2C259.6%20880.0%2C244.0%22%20fill%3D%22%23f5e6c8%22%20fill-opacity%3D%220.35%22%2F%3E%3Cpolygon%20points%3D%22970.5%2C334.5%20895.6%2C228.4%20880.0%2C244.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.42%22%2F%3E%3Cpolygon%20points%3D%22970.5%2C334.5%20864.4%2C259.6%20880.0%2C244.0%22%20fill%3D%22%23f5e6c8%22%20fill-opacity%3D%220.35%22%2F%3E%3Cpolygon%20points%3D%22789.5%2C334.5%20895.6%2C259.6%20880.0%2C244.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.42%22%2F%3E%3Cpolygon%20points%3D%22789.5%2C334.5%20864.4%2C228.4%20880.0%2C244.0%22%20fill%3D%22%23f5e6c8%22%20fill-opacity%3D%220.35%22%2F%3E%3Cpolygon%20points%3D%22789.5%2C153.5%20864.4%2C259.6%20880.0%2C244.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.42%22%2F%3E%3Cpolygon%20points%3D%22789.5%2C153.5%20895.6%2C228.4%20880.0%2C244.0%22%20fill%3D%22%23f5e6c8%22%20fill-opacity%3D%220.35%22%2F%3E%3Cpolygon%20points%3D%22880.0%2C66.0%20854.0%2C244.0%20880.0%2C244.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.42%22%2F%3E%3Cpolygon%20points%3D%22880.0%2C66.0%20906.0%2C244.0%20880.0%2C244.0%22%20fill%3D%22%23f5e6c8%22%20fill-opacity%3D%220.35%22%2F%3E%3Cpolygon%20points%3D%221058.0%2C244.0%20880.0%2C218.0%20880.0%2C244.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.42%22%2F%3E%3Cpolygon%20points%3D%221058.0%2C244.0%20880.0%2C270.0%20880.0%2C244.0%22%20fill%3D%22%23f5e6c8%22%20fill-opacity%3D%220.35%22%2F%3E%3Cpolygon%20points%3D%22880.0%2C422.0%20906.0%2C244.0%20880.0%2C244.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.42%22%2F%3E%3Cpolygon%20points%3D%22880.0%2C422.0%20854.0%2C244.0%20880.0%2C244.0%22%20fill%3D%22%23f5e6c8%22%20fill-opacity%3D%220.35%22%2F%3E%3Cpolygon%20points%3D%22702.0%2C244.0%20880.0%2C270.0%20880.0%2C244.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.42%22%2F%3E%3Cpolygon%20points%3D%22702.0%2C244.0%20880.0%2C218.0%20880.0%2C244.0%22%20fill%3D%22%23f5e6c8%22%20fill-opacity%3D%220.35%22%2F%3E%3C%2Fg%3E%3Cpolygon%20points%3D%22880.0%2C24.0%20872.0%2C42.0%20888.0%2C42.0%22%20fill%3D%22%237a4a1c%22%20fill-opacity%3D%220.5%22%20stroke%3D%22%237a4a1c%22%20stroke-width%3D%221.1%22%20opacity%3D%220.7%22%2F%3E%3C/svg%3E") center / cover no-repeat; border-bottom: 1px solid var(--rule); }
+body { overflow-x: clip; }
+
+.hero-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-family: var(--font-serif);
+  font-weight: normal;
+  font-size: 2.5rem;
+  line-height: 1.15;
+  color: var(--brown);
+  max-width: 720px;
+  margin-bottom: 1.25rem;
+}
+
+.tabs input { position: absolute; opacity: 0; pointer-events: none; }
+.tab-labels { display: flex; gap: 0.5rem; margin: 0 0 1rem; }
+.tab-labels label { font-family: Arial, sans-serif; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--rule); padding: 0.4rem 0.9rem; cursor: pointer; }
+.tab-panel { display: none; }
+#ex1:checked ~ .p1, #ex2:checked ~ .p2 { display: block; }
+#ex1:checked ~ .tab-labels label[for="ex1"], #ex2:checked ~ .tab-labels label[for="ex2"] { background: var(--brown); border-color: var(--brown); color: #fff; }
+#ex1:focus-visible ~ .tab-labels label[for="ex1"], #ex2:focus-visible ~ .tab-labels label[for="ex2"] { outline: 2px solid var(--brown-light); outline-offset: 2px; }
+.more summary { cursor: pointer; }
+.more summary::marker { color: var(--brown-light); }
+.more[open] summary { margin-bottom: 0.4rem; }
+.more > .callout { margin-top: 0.6rem; }
+.section-body details.more { max-width: 640px; margin: 0 0 1rem; }
+.tabs details.more, .tabs .tab-panel > details.more { max-width: none; margin: 0; padding: 0.75rem 0; border-top: 1px solid var(--rule); }
+.tabs > details.more:last-child { border-bottom: 1px solid var(--rule); }
+.tabs .tab-panel > details.more { border-top: 1px solid var(--rule); }
+.tabs summary { font-family: Arial, sans-serif; font-size: 0.95rem; color: var(--ink); }
+.tabs details.more > .callout { margin-top: 0.8rem; }
+.hero-body { font-size: 1.05rem; color: var(--ink); max-width: 640px; }
+
+/* ═══════════════════════════════════════════════════════════
+   §5  CARDS
+═══════════════════════════════════════════════════════════ */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  margin: 1.5rem 0;
+  max-width: 700px;
+}
+
+.sub-h { font-family: var(--font-serif); font-weight: normal; font-size: 1.3rem; color: var(--brown); margin: 2rem 0 0.6rem; }
+.cards-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 800px) { .cards-3 { grid-template-columns: 1fr; } }
+.card { background: var(--parchment); padding: 1.25rem 1.4rem; }
+
+.card h3 {
+  font-family: var(--font-serif);
+  font-weight: normal;
+  font-size: 1.15rem;
+  color: var(--brown);
+  margin-bottom: 0.4rem;
+}
+
+.card p { font-size: 0.9rem; color: var(--ink); margin-bottom: 0; }
+
+.card-tag {
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+.callout {
+  background: var(--parchment);
+  border-left: 3px solid var(--brown-light);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  max-width: 640px;
+  font-size: 0.92rem;
+}
+
+.btn {
+  display: inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.7rem 1.4rem;
+  border: 1px solid var(--brown);
+}
+.btn-primary { background: var(--brown); color: #fff; }
+.btn-primary:hover { background: var(--brown-mid); text-decoration: none; }
+
+/* ═══════════════════════════════════════════════════════════
+   §6  FOOTER — verbatim from consvltor.net
+═══════════════════════════════════════════════════════════ */
+.figure-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.5rem 0; max-width: 700px; }
+.figure-row img { aspect-ratio: 4 / 3; object-fit: cover; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
+figcaption { font-size: 0.78rem; color: var(--muted); margin-top: 0.4rem; line-height: 1.5; }
+.figure-narrow { max-width: 300px; margin: 1.5rem 0; }
+.ladder { max-width: 700px; margin: 1.5rem 0; }
+.ladder svg { width: 100%; height: auto; display: block; }
+@media (max-width: 800px) { .figure-row { grid-template-columns: 1fr; } }
+
+.sources ol { margin-left: 1.2rem; font-size: 0.72rem; color: var(--muted); line-height: 1.6; }
+.sources li { margin-bottom: 0.3rem; }
+.sources-end .section-label, .sources-end .section-sub { font-size: 0.68rem; }
+.sources-end { padding-top: 2rem; padding-bottom: 2rem; }
+.section-body sup, .section-body a[href="#sources"] { font-size: 0.8em; }
+
+footer { border-top: 1px solid var(--rule); padding: 1.75rem 0; }
+
+.footer-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: normal;
+  color: var(--brown);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.footer-privacy,
+.footer-copy {
+  font-size: 0.68rem;
+  color: var(--muted);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.privacy-trigger {
+  position: relative;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-style: dotted;
+}
+
+.privacy-tooltip {
+  display: none;
+  position: absolute;
+  bottom: 1.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 320px;
+  background: var(--parchment);
+  border: 1px solid var(--rule);
+  padding: 0.85rem 1rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  text-transform: none;
+  line-height: 1.6;
+  z-index: 100;
+}
+
+.privacy-trigger:hover .privacy-tooltip,
+.privacy-trigger:focus .privacy-tooltip { display: block; }
+
+/* ═══════════════════════════════════════════════════════════
+   §7  HAMBURGER / MOBILE — verbatim from consvltor.net
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 800px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0; right: 0;
+    background: #fff;
+    border-bottom: 1px solid var(--rule);
+    flex-direction: column;
+    gap: 0;
+    margin-left: 0;
+    padding: 0.5rem 0;
+  }
+
+  .nav-links.open { display: flex; }
+
+  .nav-links a {
+    padding: 0.65rem 1.5rem;
+    border-bottom: 1px solid var(--parchment-alt);
+  }
+
+  .nav-links a:last-child { border-bottom: none; }
+
+  .nav-hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 4px;
+    background: none;
+    border: none;
+  }
+
+  .nav-hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--brown);
+  }
+
+  .section-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .cards { grid-template-columns: 1fr; }
+  h1 { font-size: 2rem; }
+  .footer-inner { flex-direction: column; gap: 0.75rem; text-align: center; }
+}
+
+@media (min-width: 801px) {
+  .nav-hamburger { display: none; }
+}
+
+
+.fig { max-width: 700px; margin: 1.5rem 0; }
+.fig svg { width: 100%; height: auto; display: block; }
+.steps-list { max-width:640px; margin:1rem 0 0 1.2rem; }
+.steps-list li { margin-bottom:0.6rem; }
+.section-body ul { margin: 0 0 1rem 1.2rem; max-width: 640px; }
+.section-body ul li { margin-bottom: 0.9rem; }
+.hl { font-family: var(--font-serif); font-size: 1.2em; font-style: italic; line-height: 1; color: var(--brown); }
+</style>
+</head>
+<body>
+
+<!-- NAV — as consvltor.net, with Cockpit marked active (link goes into the live nav as the last step) -->
+<header>
+  <div class="nav">
+    <a href="https://consvltor.net" class="logo">
+      <span class="logo-mark">C&#x0298;NSVLT&#x0298;R</span>
+    </a>
+    <button class="nav-hamburger" id="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links">
+      <a href="https://consvltor.net/#why"       onclick="closeNav()">Why</a>
+      <a href="https://consvltor.net/#who"       onclick="closeNav()">Who</a>
+      <a href="https://consvltor.net/#what"      onclick="closeNav()">What</a>
+      <a href="https://consvltor.net/#how"       onclick="closeNav()">How</a>
+      <a href="https://consvltor.net/#etymology" onclick="closeNav()">Etymology</a>
+      <a href="https://consvltor.net/cockpit/cockpit_index.html" class="active" onclick="closeNav()">AI Cockpit</a>
+      <a href="https://consvltor.net/commentarii" onclick="closeNav()">Commentarii</a>
+      <a href="https://consvltor.net/#contact"   onclick="closeNav()">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HERO -->
+  <section class="hero" style="border-top:none;">
+    <div class="hero-kicker">The cockpit</div>
+    <h1>AI strategy, implementation and operations can be tricky. The AI ecosystem and capabilities keep changing, and AI agents do not deliver as independently as hyped expectations anticipated.<span style="display:block;margin-top:0.7em;">Meanwhile pressure for humans in key roles is higher than ever.</span></h1>
+    <p class="hero-body"><span class="logo-mark">C&#x0298;NSVLT&#x0298;R</span>&rsquo;s AI operating partners help private equity funds, their portfolio companies and their advisers with the design, build and running of AI-enhanced capabilities that deliver value creation. We help clients orchestrate those capabilities through a series of customised cockpits built around key roles. AI agents take the work that can be handed over, the human stays accountable and focuses on the parts of the work that create value, while the know-how and details grow and stay in house.</p>
+    <p class="hero-body" style="margin-top:1rem;">There is a common view of using AI as a copilot&hellip; but a copilot implies the existence of a pilot, and a pilot needs a cockpit.</p>
+  </section>
+
+  <!-- WHERE AGENTS ARE TODAY -->
+  <section id="today">
+    <div class="section-grid">
+      <div>
+        <div class="section-label">Where agents are today</div>
+        <div class="section-sub">Useful, not yet reliable across a whole role</div>
+      </div>
+      <div class="section-body">
+        <p>Agents are useful for work with well defined boundaries that can be checked. But agents are not yet reliable across a whole role, and deployment is running ahead of results.</p>
+        <ul>
+          <li><strong>In tests, agents complete part of a job.</strong> Carnegie Mellon University, a leading US research university in AI, ran agents in a simulated software company. The best one finished <span class="hl">about 30% of the tasks alone</span>, solving simple ones and failing long, multi-step ones <a href="#sources">[1]</a>. Salesforce's CRMArena-Pro benchmark shows about 58% success on single-turn tasks, falling to about 35% over several turns <a href="#sources">[2]</a>.</li>
+          <li><strong>In companies, use is ahead of results.</strong> McKinsey's 2026 survey of 1,719 respondents found 40% of large organisations scaling agents, but <span class="hl">only 37% reporting any EBIT impact</span> <a href="#sources">[3]</a>.</li>
+          <li><strong>In private equity, surveys from advisers show a lot of activity, but uneven results.</strong> Grant Thornton has 46% of PE leaders scaling AI but <span class="hl">only 24% reporting revenue growth</span> from it <a href="#sources">[4]</a>. FTI reports 95% of programmes in production meeting their business case, but only 7% at enterprise scale <a href="#sources">[5]</a>.</li>
+          <li><strong>Firms that get value redesign the work, not just add the tool.</strong> About three quarters of McKinsey's top performers redesigned workflows around the technology <a href="#sources">[3]</a>. This points to a maxim the industry seems to keep forgetting with each wave of technology: for it to deliver, strategy, operations and tools have to be aligned. And that is not an easy thing to do.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY A PERSON STAYS IN THE LOOP -->
+  <section id="loop">
+    <div class="section-grid">
+      <div>
+        <div class="section-label">Why a human stays in the loop</div>
+        <div class="section-sub">And what the design has to do about it</div>
+      </div>
+      <div class="section-body">
+        <p>AI agents still fail too often. But it is clear that agents and agentic workflows are the way forward. There is a tension: wait until AI is reliable enough to work independently, risking being left behind by more courageous competitors, or start deploying agents and implementing agentic workflows.</p>
+        <p>But putting a human next to an AI agent does not make the result better by itself. It does when the human actually checks and keeps control over critical decision making. The trick is to design AI cockpits around that.</p>
+        <p>Four findings show how the human&rsquo;s check can go wrong:</p>
+        <ul>
+          <li><strong>Human plus AI is not automatically better than either alone.</strong> Across 106 experiments, combinations did worse on average than the better of the two working alone. They lost on decision tasks and gained on content creation <a href="#sources">[6]</a>.</li>
+          <li><strong>People follow the AI when it is wrong.</strong> In a study of 758 BCG consultants, AI helped on tasks inside its capability. On a task outside it, users were 19 percentage points less likely to get the right answer <a href="#sources">[7]</a>.</li>
+          <li><strong>If flagging a mistake is hard, mistakes get through.</strong> When flagging took more effort, people accepted more wrong answers (2,784 participants) <a href="#sources">[8]</a>.</li>
+          <li><strong>Oversight thins as the work gets harder.</strong> Anthropic&rsquo;s estimate for its own agents is human involvement in 87% of tool calls on minimal-complexity tasks and 67% on high-complexity ones <a href="#sources">[9]</a>. That is one data point, from the maker of the model, and the model made the estimate.</li>
+        </ul>
+        <p>Each of these is something a cockpit can be designed against: make the check easy, make it visible, and tie it to how much is at stake.</p>
+                <p>Accountability stays with the human, which is also where advisers are heading: Accenture and Wharton, for example, argue that humans must stay in the lead <a href="#sources">[11]</a>, and three quarters of KPMG's asset management and PE respondents require human validation of agent outputs <a href="#sources">[10]</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY ROLES AND THE COCKPIT -->
+  <section id="cockpit">
+    <div class="section-grid">
+      <div>
+        <div class="section-label">Who goes in the cockpit</div>
+        <div class="section-sub">The few roles that carry the weight</div>
+      </div>
+      <div class="section-body">
+        <p>The people who go in the cockpit should be (at this point in time, with the current AI maturity) the few who carry the weight of a deal or a company. In most of them a handful of roles do, and often several critical processes meet in the same role. Equipping those roles is worth more than equipping the many.</p>
+        <div class="tabs">
+          <input type="radio" name="ex" id="ex1" checked><input type="radio" name="ex" id="ex2">
+          <div class="tab-labels"><label for="ex1">In the fund</label><label for="ex2">In a portfolio company</label></div>
+          <div class="tab-panel p1"><figure class="fig">
+          <svg viewBox="0 0 700 340" role="img" aria-labelledby="cp-t cp-d" xmlns="http://www.w3.org/2000/svg">
+            <title id="cp-t">Illustration of a cockpit for the managing director of an infrastructure fund</title>
+            <desc id="cp-d">Three panels: the agents and their status, items waiting for approval tagged heavy or routine, and the business numbers the human answers for.</desc>
+            <rect x="1" y="1" width="698" height="338" fill="#fdf8f0" stroke="#c9a87a"/>
+            <text x="20" y="28" font-family="Times New Roman, serif" font-size="15" fill="#5c2d00" letter-spacing="1.5">COCKPIT &#183; INFRASTRUCTURE FUND MD &#183; ILLUSTRATION</text>
+            <line x1="20" y1="40" x2="680" y2="40" stroke="#c9a87a"/>
+            <!-- panel 1 -->
+            <rect x="20" y="54" width="205" height="218" fill="#fff" stroke="#c9a87a"/>
+            <text x="34" y="78" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a" letter-spacing="1.2">AGENTS</text>
+            <g font-family="Arial, sans-serif" font-size="12.5" fill="#2a1500">
+              <circle cx="40" cy="106" r="5" fill="none" stroke="#5c2d00" stroke-width="1.6"/><text x="54" y="110">Deal screening</text><text x="54" y="125" font-size="11" fill="#7a5c3a">running</text>
+              <circle cx="40" cy="152" r="5" fill="#5c2d00"/><text x="54" y="156">Diligence tracker</text><text x="54" y="171" font-size="11" fill="#7a5c3a">drafted</text>
+              <circle cx="40" cy="198" r="5" fill="#a0601a"/><text x="54" y="202">Asset monitoring</text><text x="54" y="217" font-size="11" fill="#7a5c3a">waiting for you</text>
+              <circle cx="40" cy="244" r="5" fill="none" stroke="#c9a87a" stroke-width="1.6"/><text x="54" y="248">Investor reports</text><text x="54" y="263" font-size="11" fill="#7a5c3a">idle</text>
+            </g>
+            <!-- panel 2 -->
+            <rect x="241" y="54" width="218" height="218" fill="#fff" stroke="#c9a87a"/>
+            <text x="255" y="78" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a" letter-spacing="1.2">WAITING FOR APPROVAL</text>
+            <g font-family="Arial, sans-serif" font-size="12.5" fill="#2a1500">
+              <rect x="255" y="92" width="190" height="46" fill="#f5ede0" stroke="#c9a87a"/>
+              <text x="265" y="111">Investment committee paper</text>
+              <rect x="265" y="118" width="46" height="14" fill="#5c2d00"/><text x="270" y="129" font-size="10" fill="#fff" letter-spacing="0.6">HEAVY</text>
+              <text x="318" y="129" font-size="11" fill="#7a5c3a">full review</text>
+              <rect x="255" y="146" width="190" height="46" fill="#f5ede0" stroke="#c9a87a"/>
+              <text x="265" y="165">Adviser report summary</text>
+              <rect x="265" y="172" width="46" height="14" fill="#5c2d00"/><text x="270" y="183" font-size="10" fill="#fff" letter-spacing="0.6">HEAVY</text>
+              <text x="318" y="183" font-size="11" fill="#7a5c3a">full review</text>
+              <rect x="255" y="200" width="190" height="46" fill="#f5ede0" stroke="#c9a87a"/>
+              <text x="265" y="219">Broker teasers, first pass</text>
+              <rect x="265" y="226" width="58" height="14" fill="none" stroke="#5c2d00"/><text x="270" y="237" font-size="10" fill="#5c2d00" letter-spacing="0.6">ROUTINE</text>
+              <text x="330" y="237" font-size="11" fill="#7a5c3a">by exception</text>
+            </g>
+            <!-- panel 3 -->
+            <rect x="475" y="54" width="205" height="218" fill="#fff" stroke="#c9a87a"/>
+            <text x="489" y="78" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a" letter-spacing="1.2">NUMBERS I ANSWER FOR</text>
+            <g font-family="Arial, sans-serif" font-size="12.5" fill="#2a1500">
+              <text x="489" y="106">Pipeline against target</text>
+              <rect x="489" y="114" width="176" height="8" fill="#f5ede0" stroke="#c9a87a"/><rect x="489" y="114" width="140" height="8" fill="#5c2d00"/>
+              <text x="489" y="140" font-size="11" fill="#7a5c3a">on plan</text>
+              <text x="489" y="170">Assets against plan</text>
+              <rect x="489" y="178" width="176" height="8" fill="#f5ede0" stroke="#c9a87a"/><rect x="489" y="178" width="84" height="8" fill="#a0601a"/>
+              <text x="489" y="204" font-size="11" fill="#7a5c3a">watch</text>
+              <text x="489" y="234">Live diligence</text>
+              <rect x="489" y="242" width="176" height="8" fill="#f5ede0" stroke="#c9a87a"/><rect x="489" y="242" width="88" height="8" fill="#5c2d00"/>
+              <text x="489" y="266" font-size="11" fill="#7a5c3a">week 4 of 8</text>
+            </g>
+            <text x="20" y="300" font-family="Arial, sans-serif" font-size="12" fill="#2a1500">Heavy items get a full review. Routine items are checked by exception. Nothing leaves without the human.</text>
+            <text x="20" y="320" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a">Illustration of the layout only. The names and statuses are examples, not a client.</text>
+          </svg>
+          <figcaption>What one human sees in the cockpit: what each agent is doing, what is waiting for approval and the business numbers they answer for.</figcaption>
+        </figure></div>
+          <div class="tab-panel p2"><figure class="fig">
+          <svg viewBox="0 0 700 340" role="img" aria-labelledby="cp2-t cp2-d" xmlns="http://www.w3.org/2000/svg">
+            <title id="cp2-t">Illustration of a cockpit for the finance lead of a portfolio company</title>
+            <desc id="cp2-d">Three panels: the agents and their status, items waiting for approval tagged heavy or routine, and the business numbers the human answers for.</desc>
+            <rect x="1" y="1" width="698" height="338" fill="#fdf8f0" stroke="#c9a87a"/>
+            <text x="20" y="28" font-family="Times New Roman, serif" font-size="15" fill="#5c2d00" letter-spacing="1.5">COCKPIT &#183; PORTFOLIO COMPANY FINANCE LEAD &#183; ILLUSTRATION</text>
+            <line x1="20" y1="40" x2="680" y2="40" stroke="#c9a87a"/>
+            <!-- panel 1 -->
+            <rect x="20" y="54" width="205" height="218" fill="#fff" stroke="#c9a87a"/>
+            <text x="34" y="78" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a" letter-spacing="1.2">AGENTS</text>
+            <g font-family="Arial, sans-serif" font-size="12.5" fill="#2a1500">
+              <circle cx="40" cy="106" r="5" fill="#5c2d00"/><text x="54" y="110">Month-end close</text><text x="54" y="125" font-size="11" fill="#7a5c3a">drafted</text>
+              <circle cx="40" cy="152" r="5" fill="none" stroke="#5c2d00" stroke-width="1.6"/><text x="54" y="156">Lender reporting</text><text x="54" y="171" font-size="11" fill="#7a5c3a">running</text>
+              <circle cx="40" cy="198" r="5" fill="#a0601a"/><text x="54" y="202">Board pack</text><text x="54" y="217" font-size="11" fill="#7a5c3a">waiting for you</text>
+              <circle cx="40" cy="244" r="5" fill="none" stroke="#c9a87a" stroke-width="1.6"/><text x="54" y="248">Supplier queries</text><text x="54" y="263" font-size="11" fill="#7a5c3a">idle</text>
+            </g>
+            <!-- panel 2 -->
+            <rect x="241" y="54" width="218" height="218" fill="#fff" stroke="#c9a87a"/>
+            <text x="255" y="78" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a" letter-spacing="1.2">WAITING FOR APPROVAL</text>
+            <g font-family="Arial, sans-serif" font-size="12.5" fill="#2a1500">
+              <rect x="255" y="92" width="190" height="46" fill="#f5ede0" stroke="#c9a87a"/>
+              <text x="265" y="111">Lender certificate</text>
+              <rect x="265" y="118" width="46" height="14" fill="#5c2d00"/><text x="270" y="129" font-size="10" fill="#fff" letter-spacing="0.6">HEAVY</text>
+              <text x="318" y="129" font-size="11" fill="#7a5c3a">full review</text>
+              <rect x="255" y="146" width="190" height="46" fill="#f5ede0" stroke="#c9a87a"/>
+              <text x="265" y="165">Board pack, narrative</text>
+              <rect x="265" y="172" width="46" height="14" fill="#5c2d00"/><text x="270" y="183" font-size="10" fill="#fff" letter-spacing="0.6">HEAVY</text>
+              <text x="318" y="183" font-size="11" fill="#7a5c3a">full review</text>
+              <rect x="255" y="200" width="190" height="46" fill="#f5ede0" stroke="#c9a87a"/>
+              <text x="265" y="219">Accruals, routine items</text>
+              <rect x="265" y="226" width="58" height="14" fill="none" stroke="#5c2d00"/><text x="270" y="237" font-size="10" fill="#5c2d00" letter-spacing="0.6">ROUTINE</text>
+              <text x="330" y="237" font-size="11" fill="#7a5c3a">by exception</text>
+            </g>
+            <!-- panel 3 -->
+            <rect x="475" y="54" width="205" height="218" fill="#fff" stroke="#c9a87a"/>
+            <text x="489" y="78" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a" letter-spacing="1.2">NUMBERS I ANSWER FOR</text>
+            <g font-family="Arial, sans-serif" font-size="12.5" fill="#2a1500">
+              <text x="489" y="106">Cash against plan</text>
+              <rect x="489" y="114" width="176" height="8" fill="#f5ede0" stroke="#c9a87a"/><rect x="489" y="114" width="140" height="8" fill="#5c2d00"/>
+              <text x="489" y="140" font-size="11" fill="#7a5c3a">on plan</text>
+              <text x="489" y="170">Headroom on loan terms</text>
+              <rect x="489" y="178" width="176" height="8" fill="#f5ede0" stroke="#c9a87a"/><rect x="489" y="178" width="84" height="8" fill="#a0601a"/>
+              <text x="489" y="204" font-size="11" fill="#7a5c3a">watch</text>
+              <text x="489" y="234">Close status</text>
+              <rect x="489" y="242" width="176" height="8" fill="#f5ede0" stroke="#c9a87a"/><rect x="489" y="242" width="106" height="8" fill="#5c2d00"/>
+              <text x="489" y="266" font-size="11" fill="#7a5c3a">day 3 of 5</text>
+            </g>
+            <text x="20" y="300" font-family="Arial, sans-serif" font-size="12" fill="#2a1500">Heavy items get a full review. Routine items are checked by exception. Nothing leaves without the human.</text>
+            <text x="20" y="320" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a">Illustration of the layout only. The names and statuses are examples, not a client.</text>
+          </svg>
+          <figcaption>What one human sees in the cockpit: what each agent is doing, what is waiting for approval and the business numbers they answer for.</figcaption>
+        </figure></div>
+          <div class="tab-panel p1"><details class="more"><summary>About this illustration</summary><div class="callout"><em>Illustration only, not a case study:</em> the managing director of an infrastructure fund, who sources, diligences and monitors direct investments. The cockpit shows which screening and diligence work the agents have drafted, what is waiting for sign-off, and how the pipeline and the assets stand against plan. The heavy items get a full review and the routine ones are checked by exception.</div></details></div>
+          <div class="tab-panel p2"><details class="more"><summary>About this illustration</summary><div class="callout"><em>Illustration only, not a case study:</em> the finance lead of a portfolio company, who answers for the monthly close, the reporting to lenders and the board pack. The cockpit shows which of those the agents have drafted, what is waiting for sign-off, and where the numbers differ from plan. The heavy items get a full review and the routine ones are checked by exception.</div></details></div>
+          <details class="more"><summary>The arithmetic</summary> The impact of an AI gain is the size of the gain times the weight of the role. A 5% gain in a role where several key processes converge can be worth more than a 15% gain in a role downstream of it. This is merely reasoning. Finding those roles is part of how <span class="logo-mark">C&#x0298;NSVLT&#x0298;R</span> works.</details>
+          <details class="more"><summary>The know-how of the pilot</summary> The know-how sits in a company cockpit, and it is designed to be company IP. It does not leave with the cockpit user, nor does it belong to a vendor or an outside adviser. When a key person leaves or retires, much less is lost and the successor ramps up faster. Judgement does not transfer in full, so we do not claim that nothing is lost. At this stage, we treat this effect as part of the design objectives and propose to measure its effects in the pilot.</details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINKED COCKPITS -->
+  <section id="linked">
+    <div class="section-grid">
+      <div>
+        <div class="section-label">Linked cockpits</div>
+        <div class="section-sub">Pilots working together</div>
+      </div>
+      <div class="section-body">
+        <p>When two key roles hand work to each other, their cockpits can be linked, so context travels with the work and nobody should have to re-brief.</p>
+        <ul>
+          <li><strong>Information moves both ways without having to chase.</strong> The company's cockpits have monthly figures, asset performance and regulatory returns ready when the PE house asks. The house's cockpits send back requests, targets and decisions the same way. Nobody has to chase or compile a pack.</li>
+          <li><strong>The company stays in control.</strong> The person in the key role approves what leaves, within permissions agreed in advance, and routine items can be pre-approved. The PE house gets what has been agreed, directly and on time. Information flow (and barriers) between funds, clients and deals are part of the design.</li>
+          <li><strong>From the deal into the portfolio.</strong> The diligence findings and the value creation plan reach the company's own cockpits, so the work started before the deal does not start again after it.</li>
+        </ul>
+        <figure class="fig">
+          <svg viewBox="0 0 700 368" role="img" aria-labelledby="fm-t fm-d" xmlns="http://www.w3.org/2000/svg">
+            <title id="fm-t">Linked cockpits: information moves both ways between the PE house and the portfolio company, and a human approves what leaves each cockpit</title>
+            <desc id="fm-d">Two cockpits in a PE house and three in a portfolio company, each with one human and one agent. Dashed links with arrows at both ends join the house's agents to the company's agents. A dot on each link marks where a human approves what leaves.</desc>
+            <defs><marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#a0601a"/></marker></defs>
+            <rect x="12" y="30" width="280" height="270" fill="#fdf8f0" stroke="#c9a87a" stroke-dasharray="5 4"/>
+            <rect x="408" y="30" width="280" height="270" fill="#fdf8f0" stroke="#c9a87a" stroke-dasharray="5 4"/>
+            <text x="24" y="52" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a" letter-spacing="1.2">PE HOUSE</text>
+            <text x="420" y="52" font-family="Arial, sans-serif" font-size="11" fill="#7a5c3a" letter-spacing="1.2">PORTFOLIO COMPANY</text>
+            <g font-family="Arial, sans-serif" font-size="12.5" fill="#2a1500">
+              <rect x="140" y="82" width="140" height="64" fill="#fff" stroke="#5c2d00" stroke-width="1.6"/><text x="150" y="102" font-weight="bold">Managing director</text>
+              <rect x="150" y="112" width="120" height="24" fill="#f5ede0" stroke="#c9a87a"/><text x="160" y="128" font-size="11">Asset monitoring</text>
+              <rect x="140" y="182" width="140" height="64" fill="#fff" stroke="#5c2d00" stroke-width="1.6"/><text x="150" y="202" font-weight="bold">Investor relations</text>
+              <rect x="150" y="212" width="120" height="24" fill="#f5ede0" stroke="#c9a87a"/><text x="160" y="228" font-size="11">Investor reports</text>
+              <rect x="420" y="62" width="140" height="64" fill="#fff" stroke="#5c2d00" stroke-width="1.6"/><text x="430" y="82" font-weight="bold">Finance lead</text>
+              <rect x="430" y="92" width="120" height="24" fill="#f5ede0" stroke="#c9a87a"/><text x="440" y="108" font-size="11">Monthly accounts</text>
+              <rect x="420" y="142" width="140" height="64" fill="#fff" stroke="#5c2d00" stroke-width="1.6"/><text x="430" y="162" font-weight="bold">Operations director</text>
+              <rect x="430" y="172" width="120" height="24" fill="#f5ede0" stroke="#c9a87a"/><text x="440" y="188" font-size="11">Performance data</text>
+              <rect x="420" y="222" width="140" height="64" fill="#fff" stroke="#5c2d00" stroke-width="1.6"/><text x="430" y="242" font-weight="bold">Regulatory lead</text>
+              <rect x="430" y="252" width="120" height="24" fill="#f5ede0" stroke="#c9a87a"/><text x="440" y="268" font-size="11">Regulatory returns</text>
+            </g>
+            <g stroke="#a0601a" stroke-width="1.6" stroke-dasharray="6 5" fill="none">
+              <line x1="350" y1="104" x2="350" y2="264"/>
+              <line x1="276" y1="124" x2="344" y2="124" marker-start="url(#ar)" marker-end="url(#ar)"/>
+              <line x1="276" y1="224" x2="344" y2="224" marker-start="url(#ar)" marker-end="url(#ar)"/>
+              <line x1="356" y1="104" x2="424" y2="104" marker-start="url(#ar)" marker-end="url(#ar)"/>
+              <line x1="356" y1="184" x2="424" y2="184" marker-start="url(#ar)" marker-end="url(#ar)"/>
+              <line x1="356" y1="264" x2="424" y2="264" marker-start="url(#ar)" marker-end="url(#ar)"/>
+            </g>
+            <g fill="#5c2d00"><circle cx="390" cy="104" r="5"/><circle cx="390" cy="184" r="5"/><circle cx="390" cy="264" r="5"/><circle cx="312" cy="124" r="5"/><circle cx="312" cy="224" r="5"/></g>
+            <text x="12" y="326" font-family="Arial, sans-serif" font-size="11.5" fill="#7a5c3a">Each box is one human's cockpit, with their agents. Information moves both ways along the dashed links.</text>
+            <text x="12" y="344" font-family="Arial, sans-serif" font-size="11.5" fill="#7a5c3a">A dot marks where a human approves what leaves their cockpit. Routine items can be pre-approved.</text>
+            <text x="12" y="360" font-family="Arial, sans-serif" font-size="11.5" fill="#7a5c3a">Illustration of the layout only: roles and agents are examples, not a client.</text>
+          </svg>
+          <figcaption>Linked cockpits: information moves both ways, and a human approves what leaves each cockpit.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section id="how">
+    <div class="section-grid">
+      <div>
+        <div class="section-label">How we work</div>
+        <div class="section-sub">Rounds that can get shorter, with an edge</div>
+      </div>
+      <div class="section-body">
+        <p>We start small and work in rounds. Each round can be shorter than the one before, and ends with a decision to extend, change or stop, so scope, direction and cost stay in your hands. The work (even if transformational) can be agreed to have an edge: it does not go on for ever.</p>
+
+        <figure class="fig">
+          <svg viewBox="0 0 700 410" role="img" aria-labelledby="st-t st-d" xmlns="http://www.w3.org/2000/svg">
+            <title id="st-t">Work in rounds that spiral outwards, get shorter, and stop at an agreed limit</title>
+            <desc id="st-d">A spiral with three turns. Each turn passes through four stages: choose, build, use and support, measure. The spiral ends at a dashed outer ring that marks the agreed limit. Beside it, three bars show that each round takes less time than the one before.</desc>
+            <g font-family="Arial, sans-serif">
+              <g stroke="#c9a87a" stroke-width="1"><line x1="12" y1="205" x2="368" y2="205"/><line x1="190" y1="27" x2="190" y2="383"/></g>
+              <circle cx="190" cy="205" r="178" fill="none" stroke="#7a3d00" stroke-width="1.2" stroke-dasharray="5 4"/>
+              <polyline points="168.0,205.0 167.6,203.8 167.3,202.6 167.0,201.4 166.8,200.1 166.7,198.8 166.6,197.4 166.7,196.0 166.8,194.7 167.0,193.3 167.2,191.9 167.6,190.5 168.0,189.1 168.6,187.7 169.2,186.3 169.9,184.9 170.7,183.6 171.6,182.3 172.5,181.0 173.6,179.7 174.7,178.5 175.9,177.4 177.2,176.3 178.6,175.3 180.0,174.3 181.5,173.4 183.1,172.6 184.8,171.9 186.4,171.2 188.2,170.6 190.0,170.2 191.8,169.8 193.7,169.5 195.6,169.3 197.6,169.3 199.6,169.3 201.6,169.4 203.6,169.7 205.6,170.1 207.6,170.5 209.6,171.1 211.5,171.8 213.5,172.7 215.4,173.6 217.3,174.7 219.2,175.8 221.0,177.1 222.7,178.5 224.4,180.0 226.0,181.6 227.6,183.3 229.0,185.1 230.4,187.0 231.7,189.0 232.9,191.1 234.0,193.2 235.0,195.4 235.8,197.7 236.6,200.1 237.2,202.5 237.7,205.0 238.0,207.5 238.3,210.1 238.3,212.7 238.3,215.3 238.1,217.9 237.8,220.5 237.3,223.2 236.7,225.8 235.9,228.4 235.0,231.0 233.9,233.5 232.7,236.0 231.4,238.5 229.9,240.9 228.2,243.2 226.5,245.5 224.6,247.7 222.5,249.8 220.4,251.8 218.1,253.7 215.7,255.5 213.2,257.1 210.6,258.7 207.9,260.1 205.1,261.4 202.2,262.5 199.3,263.5 196.2,264.3 193.1,265.0 190.0,265.5 186.8,265.8 183.6,266.0 180.3,266.0 177.1,265.9 173.8,265.5 170.5,265.0 167.2,264.3 164.0,263.4 160.8,262.3 157.6,261.1 154.5,259.7 151.4,258.1 148.4,256.3 145.5,254.4 142.7,252.3 140.0,250.1 137.3,247.7 134.8,245.1 132.4,242.4 130.2,239.5 128.1,236.5 126.1,233.4 124.3,230.2 122.7,226.9 121.2,223.4 119.9,219.9 118.8,216.3 117.9,212.6 117.2,208.8 116.7,205.0 116.3,201.1 116.2,197.2 116.3,193.3 116.6,189.4 117.1,185.5 117.8,181.5 118.7,177.6 119.9,173.8 121.2,170.0 122.8,166.2 124.6,162.5 126.5,158.9 128.7,155.4 131.1,151.9 133.6,148.6 136.4,145.4 139.3,142.4 142.4,139.4 145.6,136.7 149.1,134.1 152.6,131.7 156.3,129.4 160.2,127.4 164.2,125.5 168.3,123.8 172.4,122.4 176.7,121.2 181.1,120.2 185.5,119.4 190.0,118.8 194.5,118.5 199.1,118.5 203.7,118.6 208.3,119.0 212.9,119.7 217.4,120.6 222.0,121.8 226.4,123.2 230.9,124.8 235.2,126.7 239.5,128.8 243.7,131.1 247.7,133.7 251.7,136.5 255.5,139.5 259.1,142.8 262.6,146.2 265.9,149.8 269.1,153.6 272.0,157.6 274.8,161.8 277.3,166.1 279.6,170.6 281.7,175.2 283.6,179.9 285.2,184.8 286.5,189.7 287.6,194.7 288.4,199.8 289.0,205.0 289.3,210.2 289.3,215.4 289.0,220.7 288.5,225.9 287.7,231.2 286.6,236.4 285.2,241.6 283.6,246.7 281.6,251.7 279.4,256.6 277.0,261.5 274.2,266.2 271.3,270.8 268.0,275.3 264.5,279.5 260.8,283.7 256.9,287.6 252.7,291.3 248.3,294.8 243.8,298.1 239.0,301.2 234.1,304.0 229.0,306.6 223.8,308.9 218.4,311.0 212.9,312.7 207.3,314.2 201.6,315.4 195.8,316.3 190.0,316.8 184.1,317.1 178.2,317.1 172.3,316.7 166.4,316.1 160.5,315.1 154.6,313.8 148.8,312.2 143.1,310.3 137.5,308.1 131.9,305.6 126.5,302.7 121.2,299.6 116.1,296.2 111.2,292.6 106.4,288.6 101.8,284.4 97.4,280.0 93.3,275.3 89.4,270.3 85.7,265.2 82.4,259.8 79.2,254.3 76.4,248.6 73.9,242.7 71.6,236.7 69.7,230.6 68.1,224.3 66.9,217.9 65.9,211.5 65.3,205.0 65.1,198.5 65.2,191.9 65.6,185.3 66.4,178.7 67.5,172.2 69.0,165.7 70.8,159.3 73.0,152.9 75.5,146.7 78.3,140.5 81.5,134.5 85.0,128.7 88.8,123.0 92.9,117.6 97.3,112.3 102.0,107.3 107.0,102.5 112.2,97.9 117.7,93.6 123.4,89.6 129.3,85.9 135.5,82.5 141.8,79.4 148.3,76.7 155.0,74.3 161.8,72.2 168.7,70.5 175.7,69.1 182.8,68.1 190.0,67.5 197.2,67.3 204.5,67.4 211.7,67.9 218.9,68.8 226.1,70.1 233.3,71.8 240.3,73.8 247.3,76.3 254.2,79.1 260.9,82.2 267.5,85.7 273.8,89.6 280.0,93.8 286.0,98.4 291.8,103.2 297.3,108.4 302.5,113.9 307.5,119.7 312.1,125.7 316.5,132.0 320.5,138.5 324.2,145.2 327.6,152.2 330.5,159.3 333.1,166.6 335.4,174.1 337.2,181.7 338.7,189.4 339.7,197.2 340.3,205.0 340.6,212.9 340.4,220.8 339.8,228.7 338.7,236.6 337.3,244.5 335.4,252.2 333.1,259.9 330.5,267.5 327.4,275.0 323.9,282.3 320.0,289.4 315.8,296.4 311.2,303.1 306.2,309.6 300.8,315.8 295.2,321.8 289.2,327.5 282.9,332.9 276.3,337.9 269.4,342.6 262.3,347.0 255.0,350.9 247.4,354.5 239.6,357.7 231.7,360.5 223.6,362.9 215.3,364.9 207.0,366.4 198.5,367.5 190.0,368.2 181.4,368.4 172.9,368.1 164.3,367.4 155.7,366.3 147.2,364.7 138.8,362.6 130.5,360.1 122.2,357.2 114.2,353.8 106.3,350.0 98.6,345.8 91.1,341.2 83.8,336.1 76.8,330.7 70.1,324.9 63.7,318.8 57.5,312.3 51.8,305.4 46.3,298.3 41.3,290.9 36.6,283.2 32.3,275.2 28.5,267.0 25.1,258.6 22.1,250.0 19.5,241.2 17.4,232.3 15.8,223.3 14.7,214.2 14.0,205.0" fill="none" stroke="#5c2d00" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="14.0" cy="205.0" r="5" fill="#5c2d00"/>
+              <g font-size="12" letter-spacing="1.5" fill="#7a5c3a">
+                <text x="6" y="30">CHOOSE</text><text x="380" y="30" text-anchor="end">BUILD</text>
+                <text x="380" y="398" text-anchor="end">USE &amp; SUPPORT</text><text x="6" y="398">MEASURE</text>
+              </g>
+              <text x="190" y="401" text-anchor="middle" font-size="11.5" fill="#7a3d00">agreed limit</text>
+              <text x="420" y="45" font-size="11" letter-spacing="1" fill="#7a5c3a">TIME PER ROUND: CAN GET SHORTER</text>
+              <text x="420" y="80" font-weight="bold" font-size="13" fill="#5c2d00">Round 1</text><text x="420" y="97" font-size="12" fill="#2a1500">One role, one cockpit, a couple of AI agents</text><rect x="420" y="107" width="250" height="12" fill="#c9a87a"/><text x="420" y="165" font-weight="bold" font-size="13" fill="#5c2d00">Round 2</text><text x="420" y="182" font-size="12" fill="#2a1500">More AI agents, or a second role</text><rect x="420" y="192" width="170" height="12" fill="#c9a87a"/><text x="420" y="250" font-weight="bold" font-size="13" fill="#5c2d00">Round 3</text><text x="420" y="267" font-size="12" fill="#2a1500">A link between two cockpits</text><rect x="420" y="277" width="100" height="12" fill="#c9a87a"/>
+              <text x="420" y="330" font-size="12" fill="#2a1500">Each round ends with a decision:</text>
+              <text x="420" y="347" font-size="12" fill="#2a1500">extend, change or stop.</text>
+              <text x="420" y="378" font-size="11.5" fill="#7a5c3a">Illustration only: rounds and roles are examples.</text>
+            </g>
+          </svg>
+          <figcaption>Rounds spiral outwards, can get shorter, and stop at the agreed limit.</figcaption>
+        </figure>
+
+        <ol class="steps-list">
+          <li><strong>Choose.</strong> We start with an AI maturity assessment, to see what you are already doing, alongside the usual strategy review and operations due diligence. That is what helps us find the key roles that could be enabled, and how. We start with one.</li>
+          <li><strong>Build.</strong> One cockpit for that human, with a couple of AI agents connected to it, on platforms the client already uses. We sell the design, the checks and the upkeep, not a new platform.</li>
+          <li><strong>Use and support.</strong> Take the drudgery out of the role first, so the human wants to use it. Then keep it working: fix errors, absorb changes in the AI platforms, and update the cockpit as the role changes.</li>
+          <li><strong>Measure.</strong> Hours returned, quality, time to decision, and how much of the role is now documented. Then decide: extend, change or stop.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-grid">
+      <div>
+        <div class="section-label">Talk to us</div>
+        <div class="section-sub">A direct channel</div>
+      </div>
+      <div class="section-body">
+        <p>Tell us the role your deal or company waits on. In a short meeting we could explore whether a cockpit fits it. If it does, a first round identifies the key roles that could be enabled and how, and builds one cockpit with a couple of AI agents connected to it.</p>
+        <p>Linking cockpits is the longer engagement. We run our own cockpit every day, so the single cockpit is not theory for us. Linked cockpits are newer ground, and nothing published tests them yet. So we add a link only where two roles already hand work to each other, as a pilot with agreed measures, and extend it only on results.</p>
+        <p>The cockpit is one part of what we do. We are also an independent operating partner for due diligence and exit readiness, and the full range is in the <a href="https://consvltor.net/#what">Cubus Consvltoris</a>.</p>
+        <a class="btn btn-primary" href="mailto:hello@consvltor.net?subject=AI%20operating%20partner%20enquiry">Send a message</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+  <section id="sources" class="sources-end">
+    <div class="section-grid">
+      <div>
+        <div class="section-label">Sources</div>
+        <div class="section-sub">Self-reported adviser surveys are marked as such in the text</div>
+      </div>
+      <div class="section-body sources">
+        <ol>
+          <li>Xu, Neubig et al., <a href="https://arxiv.org/abs/2412.14161">TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks</a>, Carnegie Mellon University and collaborators, December 2024</li>
+          <li>Salesforce AI Research, CRMArena-Pro benchmark, 2025 <!-- TO CONFIRM: add the URL --></li>
+          <li>McKinsey, The State of AI, 2026 edition (1,719 respondents in 97 countries, fieldwork 4 May to 8 June 2026) <!-- TO CONFIRM: add the URL --></li>
+          <li>Grant Thornton, <a href="https://grantthornton.com/insights/survey-reports/private-equity/2026/private-equity-insights-2026-ai-impact-survey">Private equity insights: 2026 AI Impact Survey</a></li>
+          <li>FTI Consulting, <a href="https://www.fticonsulting.com/uk/insights/articles/agentic-ai-advantage">The Agentic AI Advantage</a>, 1 May 2026, citing its 2026 Private Equity AI Radar</li>
+          <li>Vaccaro, Almaatouq and Malone, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/">When combinations of humans and AI are useful</a>, Nature Human Behaviour, 2024</li>
+          <li>Dell'Acqua et al., <a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=64700">Navigating the Jagged Technological Frontier</a>, Harvard Business School working paper 24-013</li>
+          <li>Beck et al., 2025 (experiment with 2,784 participants on flagging AI errors) <!-- TO CONFIRM: full citation and URL --></li>
+          <li>Anthropic, <a href="https://www.anthropic.com/research/measuring-agent-autonomy">Measuring AI agent autonomy in practice</a>, 18 February 2026</li>
+          <li>KPMG, <a href="https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/ai-quarterly-pulse-survey-asset-management-q1-2026.pdf">AI Quarterly Pulse Survey: Asset Management and Private Equity, Q1 2026</a></li>
+          <li>Accenture and the Wharton School, <a href="https://www.accenture.com/cointelligence">The age of co-intelligence</a>, March 2026</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo"><span class="logo-mark">C&#x0298;NSVLT&#x0298;R</span></div>
+    <div class="footer-privacy">
+      <span class="privacy-trigger" tabindex="0">Privacy
+        <span class="privacy-tooltip"><em>No cookies. No trackers. No small print.</em><br><br>We are not collecting your data. If you want to talk, you know where to find us.</span>
+      </span>
+    </div>
+    <div class="footer-copy">AMDG &nbsp;&middot;&nbsp; &copy; MMXXVI</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('nav-toggle').addEventListener('click', function () {
+  document.getElementById('nav-links').classList.toggle('open');
+});
+function closeNav() {
+  document.getElementById('nav-links').classList.remove('open');
+}
+</script>
+
+</body>
+</html>
